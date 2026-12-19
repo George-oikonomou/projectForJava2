@@ -1,7 +1,29 @@
-# <ins> How to use </ins>
+# Calendar App
 
-## **RUN**
-    java -jar  ProjectForJava2-1.0-SNAPSHOT.jar
+Java desktop calendar that creates, edits and prints events stored in standard ICS files.
+
+![Main window](src/main/resources/screenshotsForReadme/MainwithRemindresSection.png)
+
+## Features
+- Open several ICS calendars, or create new ones
+- Create and edit appointments and projects
+- Change a project's status
+- List events from selected calendars for a time period
+- Reminders with sound for events in the next 30 minutes
+
+## Built with
+Java, Swing, iCal4j, JCalendar, Maven, JUnit.
+
+## Run
+Needs JDK 19 or newer and Maven.
+
+```bash
+mvn package
+java -jar target/ProjectForJava2-1.0-SNAPSHOT.jar
+```
+`mvn package` also runs the tests.
+
+# How to use
 
 - When you run the program this window should show up.
 
@@ -24,12 +46,12 @@ This button will update the ICS files you have loaded with the changes you did o
 
 ![Local Image](src/main/resources/screenshotsForReadme/FileNavigator.png)
 
-<ins>Now that you have loaded or created the calendar files you need, you can use the functionalities of the application, that will be described below. </ins>
+Now that you have loaded or created the calendar files you need, you can use the functionalities of the application, that will be described below. 
 
 ![Local Image](src/main/resources/screenshotsForReadme/MainwithRemindresSection.png)
 
 
-## FUNCTIONS
+## Functions
 
 ### ADD 
 
@@ -85,22 +107,17 @@ then it will appear in the Reminders panel. Also, when the event appears in the 
 
 Also, the current time is shown on the top right side of the app.
 
-## Addition Information
+## Additional information
 
 The ICS file should follow the correct format of an ICS file https://datatracker.ietf.org/doc/html/rfc5545 .
 - You can use an external ICS file from Google calendar as an example.
 - For the program to function properly the ICS file should have some properties for each
-component (see documentation for ISCFile).
+component (see documentation for ICSFile).
 - All the information the program asks, is required, except for the "description" which is optional. The program will ask you to reenter the information
-if there input is not valid.
+if the input is not valid.
 - After adding and saving all your events, the app will save those events in the file with the events it already had (if
 it had any).
 - The program will terminate when you press X button.
 
-# <ins>#collaborators</ins>
-
-<li><em>George Oikonomou (it2022078) </em></li>
-
-<li><em>Spyros Georgiou (it2022010) </em></li>
-
-<li><em>Georgia Vrettakou (it2022009) </em></li>
+---
+Spyros Georgiou, [Georgia Vrettakou](https://github.com/VreGeo) and [George Oikonomou](https://github.com/George-oikonomou). Built at Harokopio University of Athens.
